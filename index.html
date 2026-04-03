@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" 
+     rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="./assets/css/styles.css"/>
+    <link rel="stylesheet" type="text/css" href="./assets/css/reset.css"/> 
+    <script src="./assets/js/main.js" defer></script>
+    <title>Drag & Drop</title>
+</head>
+<body>
+
+    <div class="seccion-img">
+        <img src="./assets/img/mcaulaycaulkin.png" alt="" draggable="true" ondragstart="drag(event)" id="Caulkin">
+        <img src="./assets/img/jackiechan.png" alt="" draggable="true" ondragstart="drag(event)" id="Jackie">
+        <img src="./assets/img/hristo.png" alt="" draggable="true" ondragstart="drag(event)" id="Stoichkov">
+        <img src="./assets/img/dragon-ball-freezer-780x470.jpg" alt="" draggable="true" ondragstart="drag(event)" id="Freezer">
+        <img src="./assets/img/whoopy.jpg" alt="" draggable="true" ondragstart="drag(event)" id="Whoopi">
+    </div>
+
+    <div class="container">
+        <h1></h1>
+        <div class="figura">
+            <!--Endrop: Especifico que sucede cuando se suelta un elemento arrastrado
+            endragover: Especifico donde se pueden soltar los datos arrastrados. -->
+            <div class="box" id="2" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+            <h2>Stoichkov</h2>
+        </div>
+
+        <div class="figura">
+            <!--Endrop: Especifico que sucede cuando se suelta un elemento arrastrado
+            endragover: Especifico donde se pueden soltar los datos arrastrados. -->
+            <div class="box" id="0" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+            <h2>Caulkin</h2>
+        </div>
+
+        <div class="figura">
+            <!--Endrop: Especifico que sucede cuando se suelta un elemento arrastrado
+            endragover: Especifico donde se pueden soltar los datos arrastrados. -->
+            <div class="box" id="1" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+            <h2>Jackie</h2>
+        </div>
+        
+        <div class="figura">
+            <!--Endrop: Especifico que sucede cuando se suelta un elemento arrastrado
+            endragover: Especifico donde se pueden soltar los datos arrastrados. -->
+            <div class="box" id="4" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+            <h2>Whoopi</h2>
+        </div>
+
+        <div class="figura">
+            <!--Endrop: Especifico que sucede cuando se suelta un elemento arrastrado
+            endragover: Especifico donde se pueden soltar los datos arrastrados. -->
+            <div class="box" id="3" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+            <h2>Freezer</h2>
+        </div>
+    </div>
+
+</body>
+</html>

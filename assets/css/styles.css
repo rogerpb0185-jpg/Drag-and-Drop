@@ -1,0 +1,60 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: Montserrat;
+    font-size: 1.6rem;
+    background: radial-gradient(circle, rgb(167, 46, 56)25%, rgb(29, 11, 11) 100%);
+    
+    
+}
+
+
+h1{
+    position: absolute;
+    text-align: center;
+    font-size: 28px;
+    color: white;
+    margin-top: 27rem;
+   
+}
+
+
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+
+.seccion-img{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 5rem;
+}
+
+.box{
+    width: 200px;
+    height: 204px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: solid 2px black;
+    
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+    height: 30rem;
+    justify-content: center;
+    border-radius: 5px;
+    padding: 2rem;
+}
